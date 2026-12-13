@@ -1,0 +1,25 @@
+README.md
+  s_7076ab2cf1ae8d::t_3583316aade5cd 1-10
+cities.geojson
+  s_7076ab2cf1ae8d::t_6acaa2e1214653 1
+counties.geojson
+  s_7076ab2cf1ae8d::t_d4ddd44f6a96ee 1
+provinces.geojson
+  s_7076ab2cf1ae8d::t_a4ff6e559b67ee 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f715f3b0adb2b47ee889e3a4b3fbd990c2bef558",
+  "prompts": {},
+  "sessions": {
+    "s_7076ab2cf1ae8d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25eb1-d525-7c03-92dd-f91dae5220ac",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "象数 <zhengxue.lzx@antgroup.com>"
+    }
+  }
+}
