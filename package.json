@@ -1,0 +1,26 @@
+{
+  "name": "@lzxue/l7-tianditu-data",
+  "version": "0.2.0",
+  "description": "Tianditu administrative boundary GeoJSON for L7 examples",
+  "files": [
+    "index.json",
+    "provinces.json",
+    "cities.json",
+    "counties.json",
+    "provinces/",
+    "cities/",
+    "counties/"
+  ],
+  "scripts": {
+    "build": "node split-data.mjs",
+    "prepack": "npm run build"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lzxue/l7-tianditu-data.git"
+  }
+}
